@@ -95,6 +95,8 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:site", content: "@flowgentlabs" },
+      // <meta name="google-site-verification" content="Jm9g5iueNguzo-eTKC7usre1YMORQmhdcUwYbtadV1c" />
+      { name: "google-site-verification", content: "Jm9g5iueNguzo-eTKC7usre1YMORQmhdcUwYbtadV1c"}
     ],
     links: [
       { rel: "stylesheet", href: appCss },
